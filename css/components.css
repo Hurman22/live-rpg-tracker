@@ -1,0 +1,116 @@
+/* Buttons */
+.btn {
+    font-family: var(--font-rpg);
+    background: transparent;
+    color: var(--primary-color);
+    border: 2px solid var(--primary-color);
+    padding: 1rem 1.5rem;
+    font-size: 0.8rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    text-transform: uppercase;
+    position: relative;
+    overflow: hidden;
+    border-radius: 4px;
+}
+
+.btn:hover {
+    background: var(--primary-color);
+    color: var(--bg-color);
+    box-shadow: 0 0 15px var(--primary-color);
+}
+
+.btn-secondary {
+    color: var(--secondary-color);
+    border-color: var(--secondary-color);
+}
+
+.btn-secondary:hover {
+    background: var(--secondary-color);
+    color: var(--bg-color);
+    box-shadow: 0 0 15px var(--secondary-color);
+}
+
+.btn-primary {
+    background: var(--primary-color);
+    color: var(--bg-color);
+}
+
+.btn-primary:hover {
+    background: transparent;
+    color: var(--primary-color);
+}
+
+/* Cards */
+.card {
+    background: var(--surface-color);
+    backdrop-filter: blur(10px);
+    border: 1px solid var(--primary-color);
+    border-radius: 8px;
+    padding: 1.5rem;
+    box-shadow: inset 0 0 10px rgba(0, 240, 255, 0.1);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+    box-shadow: inset 0 0 15px rgba(0, 240, 255, 0.2), 0 0 10px rgba(0, 240, 255, 0.2);
+}
+
+/* Stat Bar */
+.stat-bar-container {
+    width: 100%;
+    height: 12px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 6px;
+    overflow: hidden;
+    position: relative;
+    border: 1px solid var(--surface-border);
+}
+
+.stat-bar-fill {
+    height: 100%;
+    transition: width 0.5s ease-out;
+}
+
+.stat-str { background-color: var(--stat-str); box-shadow: 0 0 8px var(--stat-str); }
+.stat-int { background-color: var(--stat-int); box-shadow: 0 0 8px var(--stat-int); }
+.stat-wis { background-color: var(--stat-wis); box-shadow: 0 0 8px var(--stat-wis); }
+.stat-cha { background-color: var(--stat-cha); box-shadow: 0 0 8px var(--stat-cha); }
+.stat-dex { background-color: var(--stat-dex); box-shadow: 0 0 8px var(--stat-dex); }
+.stat-vit { background-color: var(--stat-vit); box-shadow: 0 0 8px var(--stat-vit); }
+
+/* XP Bar */
+.xp-bar-container {
+    width: 100%;
+    height: 20px;
+    background: #000;
+    border: 2px solid var(--accent-color);
+    position: relative;
+    border-radius: 4px;
+}
+
+.xp-bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #b8860b, var(--accent-color));
+    box-shadow: 0 0 10px var(--accent-color);
+    transition: width 0.5s ease-out;
+}
+
+/* Inputs */
+.input-rpg {
+    background: rgba(0, 0, 0, 0.5);
+    border: 2px solid var(--primary-color);
+    color: #fff;
+    padding: 0.8rem 1rem;
+    font-family: var(--font-rpg);
+    font-size: 0.8rem;
+    width: 100%;
+    border-radius: 4px;
+    outline: none;
+    transition: box-shadow 0.2s;
+}
+
+.input-rpg:focus {
+    box-shadow: 0 0 10px var(--primary-color);
+}

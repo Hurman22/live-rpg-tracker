@@ -1,0 +1,86 @@
+/* Avatar Editor */
+.avatar-editor {
+    display: grid;
+    grid-template-columns: 1fr 300px;
+    gap: 2rem;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+@media (max-width: 768px) {
+    .avatar-editor {
+        grid-template-columns: 1fr;
+    }
+}
+
+.avatar-preview-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: var(--surface-color);
+    border: 2px dashed var(--primary-color);
+    border-radius: 12px;
+    padding: 2rem;
+    position: relative;
+}
+
+.avatar-canvas {
+    width: 256px;
+    height: 256px;
+    image-rendering: pixelated; /* Crucial for pixel art */
+    background: rgba(0, 0, 0, 0.5);
+    border: 4px solid var(--accent-color);
+    border-radius: 8px;
+    box-shadow: 0 0 20px var(--accent-color);
+    transition: transform 0.3s;
+}
+
+.avatar-controls {
+    background: var(--surface-color);
+    padding: 1.5rem;
+    border-radius: 12px;
+    border: 1px solid var(--surface-border);
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.control-group h3 {
+    font-size: 0.8rem;
+    color: var(--primary-color);
+    margin-bottom: 0.5rem;
+}
+
+.options-row {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+
+.option-btn {
+    width: 40px;
+    height: 40px;
+    border: 2px solid var(--surface-border);
+    background: transparent;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: all 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-family: var(--font-rpg);
+    font-size: 0.6rem;
+}
+
+.option-btn.active {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 10px var(--primary-color);
+    background: rgba(0, 240, 255, 0.2);
+}
+
+.option-btn:hover {
+    border-color: var(--secondary-color);
+}
